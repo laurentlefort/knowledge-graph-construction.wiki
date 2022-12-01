@@ -9,6 +9,8 @@ I will use it here to list approaches / solutions I know about and identify issu
 
 TO DO: check with the authors if it is OK to use their content in my post.
 
+3.1 Misconceptions due to data capturing
+
 * (1) A population database contains all individuals in a population.
 * (2) The population covered in a database is well defined. 
 * (3) Population databases contain complete information for all records in the database. 
